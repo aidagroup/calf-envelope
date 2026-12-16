@@ -1,0 +1,128 @@
+{
+  "name": "FN8_ppo_auv",
+  "study": "main",
+  "serves": "Tables 3, 4; Figs. 3, 5; Tables 6, 7",
+  "task": "auv",
+  "algo": "ppo",
+  "sac_alpha": null,
+  "env": "auv_g",
+  "modes": [
+    "vanilla",
+    "residual",
+    "moderate"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "nu_scales": [
+    "1"
+  ],
+  "n_runs": 30,
+  "total_steps": 5000000,
+  "ckpt_every": 250000,
+  "horizon_T_ref": 881,
+  "relaxation_fraction_f": {
+    "vanilla": null,
+    "residual": null,
+    "moderate": 0.35
+  },
+  "relaxation_factor_lambda": {
+    "vanilla": 1.0,
+    "residual": 1.0,
+    "moderate": 0.9969834086305216
+  },
+  "env_kw": {
+    "kp_y": 0.22,
+    "x_gate_y": 2.6,
+    "s0_radius": 0.16
+  },
+  "agent_config": {
+    "learning_rate": 0.0003,
+    "num_steps": 2048,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "num_minibatches": 32,
+    "update_epochs": 10,
+    "clip_coef": 0.2,
+    "ent_coef": 0.0,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "total_steps": 5000000,
+    "nu": 0.08055830001831055,
+    "kappa_low": [
+      0.2495,
+      2.0
+    ],
+    "kappa_up": [
+      865.5,
+      0.5
+    ],
+    "buffer_size": 0,
+    "learning_starts": 0
+  },
+  "out": "results/final/FN8_ppo_auv",
+  "outputs": {
+    "train": [
+      "results/final/FN8_ppo_auv/meta.json",
+      "results/final/FN8_ppo_auv/episodes.npz",
+      "results/final/FN8_ppo_auv/eval.jsonl",
+      "results/final/FN8_ppo_auv/ckpt_<step>.pkl",
+      "results/final/FN8_ppo_auv/traj_<step>.npz",
+      "results/final/FN8_ppo_auv/done"
+    ],
+    "evaluate": [
+      "results/final/FN8_ppo_auv/eval_ckpt.npz"
+    ],
+    "evaluate_margin": []
+  },
+  "commands": {
+    "train": [
+      "scripts/run_final.py",
+      "--task",
+      "auv",
+      "--algo",
+      "ppo",
+      "--modes",
+      "vanilla",
+      "residual",
+      "moderate",
+      "--seeds",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "--nu-scales",
+      "1",
+      "--total-steps",
+      "5000000",
+      "--ckpt-every",
+      "250000",
+      "--horizon",
+      "881",
+      "--out",
+      "results/final/FN8_ppo_auv"
+    ],
+    "evaluate": [
+      "scripts/eval_ckpt.py",
+      "results/final/FN8_ppo_auv"
+    ],
+    "evaluate_margin": null
+  },
+  "differs_from_presets": {},
+  "source": "results/final/FN8_ppo_auv/meta.json"
+}

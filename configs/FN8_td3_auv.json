@@ -1,0 +1,147 @@
+{
+  "name": "FN8_td3_auv",
+  "study": "main",
+  "serves": "Tables 3, 4; Figs. 3, 5, 4 (post-hoc margin), 6 (moderate mode); Figs. 7-13 (last checkpoint, seed 1); Tables 6, 7",
+  "task": "auv",
+  "algo": "td3",
+  "sac_alpha": null,
+  "env": "auv_g",
+  "modes": [
+    "vanilla",
+    "residual",
+    "moderate"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "nu_scales": [
+    "1"
+  ],
+  "n_runs": 30,
+  "total_steps": 1500000,
+  "ckpt_every": 50000,
+  "horizon_T_ref": 881,
+  "relaxation_fraction_f": {
+    "vanilla": null,
+    "residual": null,
+    "moderate": 0.35
+  },
+  "relaxation_factor_lambda": {
+    "vanilla": 1.0,
+    "residual": 1.0,
+    "moderate": 0.9969834086305216
+  },
+  "env_kw": {
+    "kp_y": 0.22,
+    "x_gate_y": 2.6,
+    "s0_radius": 0.16
+  },
+  "agent_config": {
+    "learning_rate": 0.0003,
+    "buffer_size": 1000000,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "batch_size": 256,
+    "policy_noise": 0.2,
+    "exploration_noise": 0.1,
+    "learning_starts": 25000,
+    "policy_frequency": 2,
+    "noise_clip": 0.5,
+    "nu": 0.08055830001831055,
+    "kappa_low": [
+      0.2495,
+      2.0
+    ],
+    "kappa_up": [
+      865.5,
+      0.5
+    ],
+    "selective_buffer": true,
+    "legacy_mask": true
+  },
+  "out": "results/final/FN8_td3_auv",
+  "outputs": {
+    "train": [
+      "results/final/FN8_td3_auv/meta.json",
+      "results/final/FN8_td3_auv/episodes.npz",
+      "results/final/FN8_td3_auv/eval.jsonl",
+      "results/final/FN8_td3_auv/ckpt_<step>.pkl",
+      "results/final/FN8_td3_auv/traj_<step>.npz",
+      "results/final/FN8_td3_auv/done"
+    ],
+    "evaluate": [
+      "results/final/FN8_td3_auv/eval_ckpt.npz"
+    ],
+    "evaluate_margin": [
+      "results/final/FN8_td3_auv/eval_nu.npz"
+    ]
+  },
+  "commands": {
+    "train": [
+      "scripts/run_final.py",
+      "--task",
+      "auv",
+      "--algo",
+      "td3",
+      "--modes",
+      "vanilla",
+      "residual",
+      "moderate",
+      "--seeds",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "--nu-scales",
+      "1",
+      "--total-steps",
+      "1500000",
+      "--ckpt-every",
+      "50000",
+      "--horizon",
+      "881",
+      "--out",
+      "results/final/FN8_td3_auv"
+    ],
+    "evaluate": [
+      "scripts/eval_ckpt.py",
+      "results/final/FN8_td3_auv"
+    ],
+    "evaluate_margin": [
+      "scripts/eval_ckpt.py",
+      "results/final/FN8_td3_auv",
+      "--modes",
+      "moderate",
+      "--nu-scales",
+      "0.0625",
+      "0.25",
+      "1",
+      "4",
+      "16",
+      "64",
+      "256",
+      "inf",
+      "--every",
+      "3",
+      "--out",
+      "eval_nu.npz"
+    ]
+  },
+  "differs_from_presets": {},
+  "source": "results/final/FN8_td3_auv/meta.json"
+}

@@ -1,0 +1,10 @@
+# data kept on Yandex Disk (see DATA_FILES.tsv and tools/download_data.py)
+checkpoints/*
+!checkpoints/.gitkeep
+data/results/*
+!data/results/.gitkeep
+*.part
+# environments and caches
+code/.venv/
+__pycache__/
+*.pyc

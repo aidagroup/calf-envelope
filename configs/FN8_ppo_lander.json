@@ -1,0 +1,152 @@
+{
+  "name": "FN8_ppo_lander",
+  "study": "main",
+  "serves": "Tables 3, 4; Figs. 3, 5; Tables 6, 7",
+  "task": "lander",
+  "algo": "ppo",
+  "sac_alpha": null,
+  "env": "lander_g",
+  "modes": [
+    "vanilla",
+    "residual",
+    "moderate"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "nu_scales": [
+    "1"
+  ],
+  "n_runs": 30,
+  "total_steps": 5000000,
+  "ckpt_every": 250000,
+  "horizon_T_ref": 320,
+  "relaxation_fraction_f": {
+    "vanilla": null,
+    "residual": null,
+    "moderate": 0.35
+  },
+  "relaxation_factor_lambda": {
+    "vanilla": 1.0,
+    "residual": 1.0,
+    "moderate": 0.991689450393322
+  },
+  "env_kw": {
+    "nominal": "thrust",
+    "climb": false,
+    "umax_l": 30,
+    "umax_t": 25,
+    "reward_scale": 0.04,
+    "fail_penalty": 100,
+    "x_weight": 0,
+    "y_weight": 1.0,
+    "n_steps": 2000,
+    "s0_radius": 0.5,
+    "s0_tau": 0.5,
+    "s0_max_climb": 1.5,
+    "s0_max_rate": 2.0,
+    "s0_brake_acc": 0.7,
+    "v_land": 1.0,
+    "v_desc_gain": 0.5,
+    "angle_pd_high": [
+      10,
+      20
+    ],
+    "s0_max_angle": 1.5,
+    "th_weight": 30,
+    "k_vy": 1.0,
+    "nom_x_pd": [
+      3,
+      15
+    ]
+  },
+  "agent_config": {
+    "learning_rate": 0.0003,
+    "num_steps": 2048,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "num_minibatches": 32,
+    "update_epochs": 10,
+    "clip_coef": 0.2,
+    "ent_coef": 0.0,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "total_steps": 5000000,
+    "nu": 0.5971397161483765,
+    "kappa_low": [
+      0.04001,
+      2.0
+    ],
+    "kappa_up": [
+      249.5,
+      0.5
+    ],
+    "buffer_size": 0,
+    "learning_starts": 0
+  },
+  "out": "results/final/FN8_ppo_lander",
+  "outputs": {
+    "train": [
+      "results/final/FN8_ppo_lander/meta.json",
+      "results/final/FN8_ppo_lander/episodes.npz",
+      "results/final/FN8_ppo_lander/eval.jsonl",
+      "results/final/FN8_ppo_lander/ckpt_<step>.pkl",
+      "results/final/FN8_ppo_lander/traj_<step>.npz",
+      "results/final/FN8_ppo_lander/done"
+    ],
+    "evaluate": [
+      "results/final/FN8_ppo_lander/eval_ckpt.npz"
+    ],
+    "evaluate_margin": []
+  },
+  "commands": {
+    "train": [
+      "scripts/run_final.py",
+      "--task",
+      "lander",
+      "--algo",
+      "ppo",
+      "--modes",
+      "vanilla",
+      "residual",
+      "moderate",
+      "--seeds",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "--nu-scales",
+      "1",
+      "--total-steps",
+      "5000000",
+      "--ckpt-every",
+      "250000",
+      "--horizon",
+      "320",
+      "--out",
+      "results/final/FN8_ppo_lander"
+    ],
+    "evaluate": [
+      "scripts/eval_ckpt.py",
+      "results/final/FN8_ppo_lander"
+    ],
+    "evaluate_margin": null
+  },
+  "differs_from_presets": {},
+  "source": "results/final/FN8_ppo_lander/meta.json"
+}

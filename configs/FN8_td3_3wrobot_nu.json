@@ -1,0 +1,119 @@
+{
+  "name": "FN8_td3_3wrobot_nu",
+  "study": "margin_during_training",
+  "serves": "not in the paper (fn8_ablation_nu.pdf of plot_fn8.py)",
+  "task": "3wrobot",
+  "algo": "td3",
+  "sac_alpha": null,
+  "env": "robot_nav_pen0.1",
+  "modes": [
+    "moderate"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "nu_scales": [
+    "0.0625",
+    "0.25",
+    "1",
+    "4",
+    "16",
+    "64",
+    "256",
+    "inf"
+  ],
+  "n_runs": 40,
+  "total_steps": 1500000,
+  "ckpt_every": 100000,
+  "horizon_T_ref": 1000,
+  "relaxation_fraction_f": {
+    "moderate": 0.35
+  },
+  "relaxation_factor_lambda": {
+    "moderate": 0.9973425024775944
+  },
+  "env_kw": {},
+  "agent_config": {
+    "learning_rate": 0.0003,
+    "buffer_size": 1000000,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "batch_size": 256,
+    "policy_noise": 0.2,
+    "exploration_noise": 0.1,
+    "learning_starts": 25000,
+    "policy_frequency": 2,
+    "noise_clip": 0.5,
+    "nu": 0.01,
+    "kappa_low": [
+      0.08767,
+      2.0
+    ],
+    "kappa_up": [
+      542.8,
+      0.5
+    ],
+    "selective_buffer": true,
+    "legacy_mask": true
+  },
+  "out": "results/final/FN8_td3_3wrobot_nu",
+  "outputs": {
+    "train": [
+      "results/final/FN8_td3_3wrobot_nu/meta.json",
+      "results/final/FN8_td3_3wrobot_nu/episodes.npz",
+      "results/final/FN8_td3_3wrobot_nu/eval.jsonl",
+      "results/final/FN8_td3_3wrobot_nu/ckpt_<step>.pkl",
+      "results/final/FN8_td3_3wrobot_nu/traj_<step>.npz",
+      "results/final/FN8_td3_3wrobot_nu/done"
+    ],
+    "evaluate": [
+      "results/final/FN8_td3_3wrobot_nu/eval_ckpt.npz"
+    ],
+    "evaluate_margin": []
+  },
+  "commands": {
+    "train": [
+      "scripts/run_final.py",
+      "--task",
+      "3wrobot",
+      "--algo",
+      "td3",
+      "--modes",
+      "moderate",
+      "--seeds",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "--nu-scales",
+      "0.0625",
+      "0.25",
+      "1",
+      "4",
+      "16",
+      "64",
+      "256",
+      "inf",
+      "--total-steps",
+      "1500000",
+      "--ckpt-every",
+      "100000",
+      "--horizon",
+      "1000",
+      "--out",
+      "results/final/FN8_td3_3wrobot_nu"
+    ],
+    "evaluate": [
+      "scripts/eval_ckpt.py",
+      "results/final/FN8_td3_3wrobot_nu"
+    ],
+    "evaluate_margin": null
+  },
+  "differs_from_presets": {},
+  "source": "results/final/FN8_td3_3wrobot_nu/meta.json"
+}

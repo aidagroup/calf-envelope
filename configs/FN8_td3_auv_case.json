@@ -1,0 +1,127 @@
+{
+  "name": "FN8_td3_auv_case",
+  "study": "relaxation_fraction",
+  "serves": "Fig. 6 (with the moderate mode of FN8_td3_auv)",
+  "task": "auv",
+  "algo": "td3",
+  "sac_alpha": null,
+  "env": "auv_g",
+  "modes": [
+    "conservative",
+    "high",
+    "open"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "nu_scales": [
+    "1"
+  ],
+  "n_runs": 30,
+  "total_steps": 1500000,
+  "ckpt_every": 50000,
+  "horizon_T_ref": 881,
+  "relaxation_fraction_f": {
+    "conservative": 0.1,
+    "high": 0.7,
+    "open": 0.95
+  },
+  "relaxation_factor_lambda": {
+    "conservative": 0.9886497490930715,
+    "high": 0.9991349674034067,
+    "open": 0.999882414987695
+  },
+  "env_kw": {
+    "kp_y": 0.22,
+    "x_gate_y": 2.6,
+    "s0_radius": 0.16
+  },
+  "agent_config": {
+    "learning_rate": 0.0003,
+    "buffer_size": 1000000,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "batch_size": 256,
+    "policy_noise": 0.2,
+    "exploration_noise": 0.1,
+    "learning_starts": 25000,
+    "policy_frequency": 2,
+    "noise_clip": 0.5,
+    "nu": 0.08055830001831055,
+    "kappa_low": [
+      0.2495,
+      2.0
+    ],
+    "kappa_up": [
+      865.5,
+      0.5
+    ],
+    "selective_buffer": true,
+    "legacy_mask": true
+  },
+  "out": "results/final/FN8_td3_auv_case",
+  "outputs": {
+    "train": [
+      "results/final/FN8_td3_auv_case/meta.json",
+      "results/final/FN8_td3_auv_case/episodes.npz",
+      "results/final/FN8_td3_auv_case/eval.jsonl",
+      "results/final/FN8_td3_auv_case/ckpt_<step>.pkl",
+      "results/final/FN8_td3_auv_case/traj_<step>.npz",
+      "results/final/FN8_td3_auv_case/done"
+    ],
+    "evaluate": [
+      "results/final/FN8_td3_auv_case/eval_ckpt.npz"
+    ],
+    "evaluate_margin": []
+  },
+  "commands": {
+    "train": [
+      "scripts/run_final.py",
+      "--task",
+      "auv",
+      "--algo",
+      "td3",
+      "--modes",
+      "conservative",
+      "high",
+      "open",
+      "--seeds",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "--nu-scales",
+      "1",
+      "--total-steps",
+      "1500000",
+      "--ckpt-every",
+      "50000",
+      "--horizon",
+      "881",
+      "--out",
+      "results/final/FN8_td3_auv_case"
+    ],
+    "evaluate": [
+      "scripts/eval_ckpt.py",
+      "results/final/FN8_td3_auv_case"
+    ],
+    "evaluate_margin": null
+  },
+  "differs_from_presets": {},
+  "source": "results/final/FN8_td3_auv_case/meta.json"
+}

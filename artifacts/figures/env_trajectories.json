@@ -1,0 +1,107 @@
+{
+ "pendulum": {
+  "ckpt": 1500000,
+  "pi0": {
+   "len": 261,
+   "learner_share": 0.0
+  },
+  "td3": {
+   "len": 108,
+   "learner_share": 1.0
+  },
+  "calf": {
+   "len": 99,
+   "learner_share": 0.7959183673469388
+  }
+ },
+ "cartpole": {
+  "ckpt": 1500000,
+  "pi0": {
+   "len": 257,
+   "learner_share": 0.0
+  },
+  "td3": {
+   "len": 75,
+   "learner_share": 1.0
+  },
+  "calf": {
+   "len": 79,
+   "learner_share": 0.8589743589743589
+  }
+ },
+ "2tank": {
+  "ckpt": 1500000,
+  "pi0": {
+   "len": 523,
+   "learner_share": 0.0
+  },
+  "td3": {
+   "len": 1501,
+   "learner_share": 1.0
+  },
+  "calf": {
+   "len": 440,
+   "learner_share": 0.6036446469248291
+  }
+ },
+ "omnibot": {
+  "ckpt": 1500000,
+  "pi0": {
+   "len": 723,
+   "learner_share": 0.0
+  },
+  "td3": {
+   "len": 2001,
+   "learner_share": 1.0
+  },
+  "calf": {
+   "len": 416,
+   "learner_share": 0.1493975903614458
+  }
+ },
+ "lander": {
+  "ckpt": 1500000,
+  "pi0": {
+   "len": 348,
+   "learner_share": 0.0
+  },
+  "td3": {
+   "len": 144,
+   "learner_share": 1.0
+  },
+  "calf": {
+   "len": 288,
+   "learner_share": 0.13588850174216027
+  }
+ },
+ "auv": {
+  "ckpt": 1500000,
+  "pi0": {
+   "len": 903,
+   "learner_share": 0.0
+  },
+  "td3": {
+   "len": 234,
+   "learner_share": 1.0
+  },
+  "calf": {
+   "len": 174,
+   "learner_share": 0.9653179190751445
+  }
+ },
+ "3wrobot": {
+  "ckpt": 1500000,
+  "pi0": {
+   "len": 108,
+   "learner_share": 0.0
+  },
+  "td3": {
+   "len": 123,
+   "learner_share": 1.0
+  },
+  "calf": {
+   "len": 121,
+   "learner_share": 0.9416666666666667
+  }
+ }
+}

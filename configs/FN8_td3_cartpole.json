@@ -1,0 +1,145 @@
+{
+  "name": "FN8_td3_cartpole",
+  "study": "main",
+  "serves": "Tables 3, 4; Figs. 3, 5, 4 (post-hoc margin); Figs. 7-13 (last checkpoint, seed 1); Tables 6, 7",
+  "task": "cartpole",
+  "algo": "td3",
+  "sac_alpha": null,
+  "env": "cartpole_g",
+  "modes": [
+    "vanilla",
+    "residual",
+    "moderate"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "nu_scales": [
+    "1"
+  ],
+  "n_runs": 30,
+  "total_steps": 1500000,
+  "ckpt_every": 50000,
+  "horizon_T_ref": 172,
+  "relaxation_fraction_f": {
+    "vanilla": null,
+    "residual": null,
+    "moderate": 0.35
+  },
+  "relaxation_factor_lambda": {
+    "vanilla": 1.0,
+    "residual": 1.0,
+    "moderate": 0.984524715768357
+  },
+  "env_kw": {
+    "s0_radius": 1.0
+  },
+  "agent_config": {
+    "learning_rate": 0.0003,
+    "buffer_size": 1000000,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "batch_size": 256,
+    "policy_noise": 0.2,
+    "exploration_noise": 0.1,
+    "learning_starts": 25000,
+    "policy_frequency": 2,
+    "noise_clip": 0.5,
+    "nu": 0.19898220896720886,
+    "kappa_low": [
+      7.253e-06,
+      2.0
+    ],
+    "kappa_up": [
+      672.5,
+      0.5
+    ],
+    "selective_buffer": true,
+    "legacy_mask": true
+  },
+  "out": "results/final/FN8_td3_cartpole",
+  "outputs": {
+    "train": [
+      "results/final/FN8_td3_cartpole/meta.json",
+      "results/final/FN8_td3_cartpole/episodes.npz",
+      "results/final/FN8_td3_cartpole/eval.jsonl",
+      "results/final/FN8_td3_cartpole/ckpt_<step>.pkl",
+      "results/final/FN8_td3_cartpole/traj_<step>.npz",
+      "results/final/FN8_td3_cartpole/done"
+    ],
+    "evaluate": [
+      "results/final/FN8_td3_cartpole/eval_ckpt.npz"
+    ],
+    "evaluate_margin": [
+      "results/final/FN8_td3_cartpole/eval_nu.npz"
+    ]
+  },
+  "commands": {
+    "train": [
+      "scripts/run_final.py",
+      "--task",
+      "cartpole",
+      "--algo",
+      "td3",
+      "--modes",
+      "vanilla",
+      "residual",
+      "moderate",
+      "--seeds",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "--nu-scales",
+      "1",
+      "--total-steps",
+      "1500000",
+      "--ckpt-every",
+      "50000",
+      "--horizon",
+      "172",
+      "--out",
+      "results/final/FN8_td3_cartpole"
+    ],
+    "evaluate": [
+      "scripts/eval_ckpt.py",
+      "results/final/FN8_td3_cartpole"
+    ],
+    "evaluate_margin": [
+      "scripts/eval_ckpt.py",
+      "results/final/FN8_td3_cartpole",
+      "--modes",
+      "moderate",
+      "--nu-scales",
+      "0.0625",
+      "0.25",
+      "1",
+      "4",
+      "16",
+      "64",
+      "256",
+      "inf",
+      "--every",
+      "3",
+      "--out",
+      "eval_nu.npz"
+    ]
+  },
+  "differs_from_presets": {},
+  "source": "results/final/FN8_td3_cartpole/meta.json"
+}
