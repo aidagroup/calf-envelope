@@ -28,7 +28,7 @@ paper, and one command per figure and table.
 ## Data
 
 The raw results of the runs and the saved learners are not stored in git.  They are kept in a
-public Yandex Disk folder, @@DATA_URL@@, and are listed with their md5 sums in `DATA_FILES.tsv`.
+public Yandex Disk folder, https://disk.yandex.ru/d/2muiaRRF1syETA, and are listed with their md5 sums in `DATA_FILES.tsv`.
 
 ```bash
 make download-results   # data/results/ (0.5 GB): enough for every figure and table except Figs. 7-13

@@ -29,7 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "DATA_FILES.tsv"
 # Public link of the Yandex Disk folder; may be overridden by the environment variable CALF_DATA_URL.
-DATA_URL = "@@DATA_URL@@"
+DATA_URL = "https://disk.yandex.ru/d/2muiaRRF1syETA"
 API = "https://cloud-api.yandex.net/v1/disk/public/resources/download"
 
 
