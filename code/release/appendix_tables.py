@@ -73,7 +73,7 @@ def tasks_table():
         c, cs = mt["config"], ms["config"]
         rows.append(" & ".join([
             TITLE[task], str(env.obs_dim), str(env.action_dim), str(env.n_steps),
-            "---" if d_star is None else f"{d_star:g}",
+            "0" if d_star is None else f"{d_star:g}",
             f"{q_bar:g} ({q_sac:.1f})" if q_sac != q_bar else f"{q_bar:g} ({q_sac:g})",
             tex_num(c["kappa_low"][0], 4), f"{c['kappa_up'][0]:.4g} ({cs['kappa_up'][0]:.4g})",
             str(mt["horizon"]), f"{c['nu']:.3g}", f"{lam:.5f}"]) + r" \\")

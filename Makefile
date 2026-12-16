@@ -1,4 +1,5 @@
 # Figures and tables of the paper from the stored data (CPU only).
+#   make download-paper   raw results and the seven learners of Figs. 7-13, enough for make paper
 #   make download-results the raw results of every run (0.5 GB), enough for make artifacts
 #   make download         raw results and all checkpoints (about 22 GB)
 #   make artifacts        every figure and table that needs only data/ (Figs. 3-6, 14; Tables 3-7)
@@ -12,7 +13,7 @@ RUN = cd code && JAX_PLATFORMS=cpu $(PY)
 FIG = data/results/final/figures
 
 .PHONY: paper artifacts fig-learning fig-margin fig-kappa tab-appendix env-figures collect smoke nominal \
-        configs index dry-run link-checkpoints unlink-checkpoints download download-results
+        configs index dry-run link-checkpoints unlink-checkpoints download download-results download-paper
 
 # Data of the paper from Yandex Disk (DATA_FILES.tsv): raw results (0.5 GB) and checkpoints (21 GB).
 download:
@@ -21,6 +22,13 @@ download:
 
 download-results:
 	python3 tools/download_data.py data/results
+
+# Raw results and the last TD3 learner of each task, which is all that Figs. 7-13 need.
+ENV_TASKS = pendulum cartpole 2tank omnibot lander auv 3wrobot
+download-paper:
+	python3 tools/download_data.py data/results \
+	  $(foreach t,$(ENV_TASKS),checkpoints/results/final/FN8_td3_$(t)/ckpt_1500000.pkl)
+	$(MAKE) link-checkpoints
 
 paper: artifacts env-figures
 
