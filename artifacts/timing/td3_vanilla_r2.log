@@ -1,0 +1,9 @@
+1797193122.192331950 auv td3: nu = 0.08056, T_ref = 881, kappa_low = (0.2495, 2.0), kappa_up = (865.5, 0.5), 10 runs, 200000 steps
+1797193155.690675122 steps  0.03M    0.5 min  ret/goal/ce/implausible (last 50): vani:-6866.3/0.00/q0.000/br1.000
+1797193175.157983979 steps  0.05M    0.8 min  ret/goal/ce/implausible (last 50): vani:-6571.6/0.01/q0.015/br0.512
+1797193194.615583901 steps  0.07M    1.1 min  ret/goal/ce/implausible (last 50): vani:-5858.1/0.04/q0.052/br0.320
+1797193215.086972999 steps  0.10M    1.5 min  ret/goal/ce/implausible (last 50): vani:-4731.6/0.11/q0.115/br0.005
+1797193234.554457026 steps  0.12M    1.8 min  ret/goal/ce/implausible (last 50): vani:-3778.5/0.12/q0.143/br0.001
+1797193254.069558184 steps  0.15M    2.1 min  ret/goal/ce/implausible (last 50): vani:-3053.7/0.20/q0.186/br0.001
+1797193273.523775074 steps  0.17M    2.4 min  ret/goal/ce/implausible (last 50): vani:-2615.7/0.30/q0.243/br0.001
+1797193293.985393406 steps  0.20M    2.8 min  ret/goal/ce/implausible (last 50): vani:-2111.6/0.40/q0.302/br0.000

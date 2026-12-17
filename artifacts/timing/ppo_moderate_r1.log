@@ -1,0 +1,51 @@
+1797192978.378904167 auv ppo: nu = 0.08056, T_ref = 881, kappa_low = (0.2495, 2.0), kappa_up = (865.5, 0.5), 10 runs, 1250000 steps
+1797192993.334227999 steps  0.05M    0.2 min  ret/goal/ce/implausible (last 50): mode:-4380.7/0.10/q0.112/br0.097
+1797192995.648663780 steps  0.07M    0.2 min  ret/goal/ce/implausible (last 50): mode:-4244.5/0.14/q0.124/br0.087
+1797192997.972664432 steps  0.10M    0.3 min  ret/goal/ce/implausible (last 50): mode:-3880.5/0.28/q0.150/br0.074
+1797193001.247028717 steps  0.12M    0.3 min  ret/goal/ce/implausible (last 50): mode:-3062.1/0.49/q0.184/br0.086
+1797193003.568888527 steps  0.15M    0.4 min  ret/goal/ce/implausible (last 50): mode:-2493.5/0.66/q0.234/br0.081
+1797193005.875016103 steps  0.17M    0.4 min  ret/goal/ce/implausible (last 50): mode:-2077.6/0.75/q0.292/br0.060
+1797193008.184838126 steps  0.20M    0.5 min  ret/goal/ce/implausible (last 50): mode:-1579.4/0.86/q0.368/br0.042
+1797193011.438588059 steps  0.22M    0.5 min  ret/goal/ce/implausible (last 50): mode:-1368.7/0.89/q0.410/br0.035
+1797193013.768423749 steps  0.25M    0.5 min  ret/goal/ce/implausible (last 50): mode:-1229.6/0.92/q0.425/br0.034
+1797193016.084895623 steps  0.27M    0.6 min  ret/goal/ce/implausible (last 50): mode:-1196.8/0.91/q0.452/br0.032
+1797193018.399705167 steps  0.29M    0.6 min  ret/goal/ce/implausible (last 50): mode:-1107.3/0.91/q0.511/br0.030
+1797193021.628570273 steps  0.32M    0.7 min  ret/goal/ce/implausible (last 50): mode:-1054.6/0.91/q0.511/br0.027
+1797193023.957956556 steps  0.34M    0.7 min  ret/goal/ce/implausible (last 50): mode: -988.9/0.93/q0.556/br0.026
+1797193026.289159303 steps  0.37M    0.8 min  ret/goal/ce/implausible (last 50): mode: -902.2/0.95/q0.587/br0.024
+1797193028.605077812 steps  0.39M    0.8 min  ret/goal/ce/implausible (last 50): mode: -747.3/0.98/q0.625/br0.024
+1797193031.820351719 steps  0.42M    0.8 min  ret/goal/ce/implausible (last 50): mode: -714.8/0.99/q0.628/br0.025
+1797193034.127972264 steps  0.44M    0.9 min  ret/goal/ce/implausible (last 50): mode: -770.9/0.99/q0.628/br0.020
+1797193036.470479279 steps  0.47M    0.9 min  ret/goal/ce/implausible (last 50): mode: -659.0/0.99/q0.665/br0.021
+1797193038.797710212 steps  0.49M    1.0 min  ret/goal/ce/implausible (last 50): mode: -597.0/1.00/q0.682/br0.017
+1797193042.023659418 steps  0.52M    1.0 min  ret/goal/ce/implausible (last 50): mode: -616.2/1.00/q0.690/br0.018
+1797193044.352964096 steps  0.54M    1.1 min  ret/goal/ce/implausible (last 50): mode: -584.3/1.00/q0.700/br0.014
+1797193046.699049195 steps  0.57M    1.1 min  ret/goal/ce/implausible (last 50): mode: -581.5/1.00/q0.716/br0.012
+1797193049.042630750 steps  0.59M    1.1 min  ret/goal/ce/implausible (last 50): mode: -578.5/1.00/q0.703/br0.011
+1797193052.253403894 steps  0.61M    1.2 min  ret/goal/ce/implausible (last 50): mode: -591.4/1.00/q0.685/br0.010
+1797193054.592586310 steps  0.64M    1.2 min  ret/goal/ce/implausible (last 50): mode: -533.2/1.00/q0.740/br0.010
+1797193056.910529781 steps  0.66M    1.3 min  ret/goal/ce/implausible (last 50): mode: -527.9/1.00/q0.732/br0.010
+1797193059.238571992 steps  0.69M    1.3 min  ret/goal/ce/implausible (last 50): mode: -578.7/1.00/q0.726/br0.014
+1797193062.463154862 steps  0.71M    1.4 min  ret/goal/ce/implausible (last 50): mode: -563.3/1.00/q0.722/br0.012
+1797193064.790408920 steps  0.74M    1.4 min  ret/goal/ce/implausible (last 50): mode: -602.2/1.00/q0.719/br0.010
+1797193067.122983474 steps  0.76M    1.4 min  ret/goal/ce/implausible (last 50): mode: -568.4/1.00/q0.724/br0.012
+1797193069.447509930 steps  0.79M    1.5 min  ret/goal/ce/implausible (last 50): mode: -528.5/1.00/q0.753/br0.010
+1797193072.661439855 steps  0.81M    1.5 min  ret/goal/ce/implausible (last 50): mode: -535.3/1.00/q0.721/br0.011
+1797193074.998725173 steps  0.84M    1.6 min  ret/goal/ce/implausible (last 50): mode: -513.7/1.00/q0.758/br0.010
+1797193077.332226654 steps  0.86M    1.6 min  ret/goal/ce/implausible (last 50): mode: -553.0/1.00/q0.743/br0.010
+1797193079.677220103 steps  0.88M    1.6 min  ret/goal/ce/implausible (last 50): mode: -542.4/1.00/q0.754/br0.008
+1797193082.890784060 steps  0.91M    1.7 min  ret/goal/ce/implausible (last 50): mode: -519.3/1.00/q0.760/br0.008
+1797193085.225658480 steps  0.93M    1.7 min  ret/goal/ce/implausible (last 50): mode: -537.6/1.00/q0.767/br0.009
+1797193087.563920391 steps  0.96M    1.8 min  ret/goal/ce/implausible (last 50): mode: -516.0/1.00/q0.773/br0.006
+1797193089.898783910 steps  0.98M    1.8 min  ret/goal/ce/implausible (last 50): mode: -516.2/1.00/q0.759/br0.007
+1797193093.112501000 steps  1.01M    1.9 min  ret/goal/ce/implausible (last 50): mode: -544.3/0.99/q0.760/br0.010
+1797193095.460677909 steps  1.03M    1.9 min  ret/goal/ce/implausible (last 50): mode: -502.2/1.00/q0.780/br0.008
+1797193097.783006704 steps  1.06M    1.9 min  ret/goal/ce/implausible (last 50): mode: -508.5/1.00/q0.769/br0.008
+1797193100.119292106 steps  1.08M    2.0 min  ret/goal/ce/implausible (last 50): mode: -580.5/0.99/q0.771/br0.008
+1797193103.337989894 steps  1.11M    2.0 min  ret/goal/ce/implausible (last 50): mode: -570.1/0.99/q0.748/br0.014
+1797193105.676763160 steps  1.13M    2.1 min  ret/goal/ce/implausible (last 50): mode: -517.9/1.00/q0.771/br0.008
+1797193108.002540963 steps  1.16M    2.1 min  ret/goal/ce/implausible (last 50): mode: -555.4/1.00/q0.743/br0.008
+1797193110.331017102 steps  1.18M    2.2 min  ret/goal/ce/implausible (last 50): mode: -545.0/0.99/q0.755/br0.010
+1797193113.532587367 steps  1.20M    2.2 min  ret/goal/ce/implausible (last 50): mode: -466.4/1.00/q0.772/br0.007
+1797193115.884310970 steps  1.23M    2.3 min  ret/goal/ce/implausible (last 50): mode: -523.8/0.99/q0.748/br0.013
+1797193118.220048658 steps  1.25M    2.3 min  ret/goal/ce/implausible (last 50): mode: -537.5/0.99/q0.756/br0.009

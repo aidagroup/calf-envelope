@@ -3,7 +3,7 @@
 Code, data, and reproduction pipeline of the paper
 
 > A. Bolychev, G. Malaniya, and P. Osinenko,
-> *Critic Monotone Envelope for Assisting Reinforcement Learning Agents*, IEEE Access.
+> *Critic Monotone Envelope for Assisting Reinforcement Learning Agents*, submitted to IEEE Access.
 
 CALF (critic as Lyapunov function) is an add-on to a reinforcement learning algorithm.
 At every step, the critic of the algorithm decides whether the action of the learned policy or
@@ -169,16 +169,15 @@ The GPU of each experiment is recorded in `data/results/final/<run>.gpu.txt`, an
 time at every report in `<run>.log`.
 Figures and tables are computed on a CPU and are reproduced exactly from the stored results.
 
+The computational cost of CALF (Section IV-B of the paper) was measured by `code/scripts/timing_cost.sh`
+on the AUV task on an NVIDIA GeForce RTX 3090: each algorithm is trained with and without CALF, 10 seeds
+in parallel, two repetitions.
+The logs of this measurement, with a wall-clock timestamp on every line, are in `artifacts/timing/`.
+
 ## Citation
 
-```bibtex
-@article{Bolychev2026CriticMonotoneEnvelope,
-  author  = {Bolychev, Anton and Malaniya, Georgiy and Osinenko, Pavel},
-  title   = {Critic Monotone Envelope for Assisting Reinforcement Learning Agents},
-  journal = {IEEE Access},
-  year    = {2026}
-}
-```
+The paper is under review at IEEE Access; the reference will be added here upon publication.
+Until then, please refer to this repository and to the title and authors given above.
 
 ## License
 

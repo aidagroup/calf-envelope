@@ -1,0 +1,9 @@
+1797193761.027908540 auv sac_0.2: nu = 0.08056, T_ref = 881, kappa_low = (0.2495, 2.0), kappa_up = (888.5, 0.5), 10 runs, 200000 steps
+1797193809.784815683 steps  0.03M    0.7 min  ret/goal/ce/implausible (last 50): mode:-3447.4/0.36/q0.093/br0.007
+1797193843.379045356 steps  0.05M    1.3 min  ret/goal/ce/implausible (last 50): mode:-2372.3/0.73/q0.230/br0.016
+1797193876.978675621 steps  0.07M    1.8 min  ret/goal/ce/implausible (last 50): mode:-1497.6/0.97/q0.400/br0.014
+1797193911.507656230 steps  0.10M    2.4 min  ret/goal/ce/implausible (last 50): mode:-1332.7/0.98/q0.474/br0.001
+1797193945.182228117 steps  0.12M    3.0 min  ret/goal/ce/implausible (last 50): mode:-1186.6/1.00/q0.538/br0.001
+1797193978.766159658 steps  0.15M    3.5 min  ret/goal/ce/implausible (last 50): mode:-1097.7/1.00/q0.590/br0.000
+1797194012.349211642 steps  0.17M    4.1 min  ret/goal/ce/implausible (last 50): mode: -998.0/1.00/q0.610/br0.000
+1797194046.828577298 steps  0.20M    4.7 min  ret/goal/ce/implausible (last 50): mode: -889.4/1.00/q0.633/br0.000
